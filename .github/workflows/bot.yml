@@ -1,0 +1,63 @@
+name: coin fabriek
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+concurrency:
+  group: coin-fabriek
+  cancel-in-progress: false
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Bot draaien
+        run: python main.py --once
+        env:
+          DRY_RUN: "false"
+          DEPLOY: "false"
+          COIN_INTERVAL_MIN: "45"
+          WALLET_PRIVATE_KEY: ${{ secrets.WALLET_PRIVATE_KEY }}
+          WALLET_PUBLIC_KEY: ${{ secrets.WALLET_PUBLIC_KEY }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+          PROFILE_URL: ${{ secrets.PROFILE_URL }}
+          AGREE_COIN: ${{ secrets.AGREE_COIN }}
+          DISAGREE_COIN: ${{ secrets.DISAGREE_COIN }}
+          PINATA_JWT: ${{ secrets.PINATA_JWT }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+      - name: Wijzigingen bewaren
+        run: |
+          git config user.name "coin-fabriek"
+          git config user.email "coin-fabriek@users.noreply.github.com"
+          git add -A data website
+          git diff --cached --quiet || (git commit -m "update" && git pull --rebase && git push)
+
+  deploy:
+    needs: run
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: website
+      - id: d
+        uses: actions/deploy-pages@v4
