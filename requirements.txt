@@ -1,0 +1,5 @@
+requests
+Pillow
+solders
+base58
+tzdata

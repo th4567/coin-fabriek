@@ -1,0 +1,7 @@
+# Eigen stellingen. Een per regel. Deze gaan voor op de ingebouwde lijst.
+# Formaat:  P: volledige stelling | korte naam voor de coin
+#           L: volledige stelling | korte naam voor de coin
+# P = politiek/prikkelend, L = licht. De korte naam is max ongeveer 24 tekens.
+# Formuleer als neutrale stelling zonder beledigingen, zodat beide kanten kunnen kiezen.
+# Voorbeeld (haal het # weg om te gebruiken):
+# P: The US should lift sanctions on Iran if it opens the Strait of Hormuz | Sanctions for Hormuz

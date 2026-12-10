@@ -1,0 +1,5 @@
+.env
+data/WALLET-BEWAAR-DIT.txt
+data/bot.log
+__pycache__/
+*.pyc

@@ -1,0 +1,5 @@
+# Extra namen om in de gaten te houden. Een per regel, formaat:
+#   CATEGORIE: Volledige naam | korte naam
+# Categorieen: LAND (politiek, grote landen), CRYPTO, ECONOMIE, BEDRIJF
+# De ingebouwde lijst staat in stelling/events.py. Haal het # weg om te gebruiken:
+# CRYPTO: Brian Armstrong | Armstrong
