@@ -1,6 +1,7 @@
 {
- "last_coin_ts": 1797019035.5832498,
- "last_market_ts": 1797019036.281253,
+ "last_coin_ts": 1797022903.0397422,
+ "last_market_ts": 1797022907.736143,
  "last_cleanup": "2026-12-11",
- "last_statement_try": 1796958953.873477
+ "last_statement_try": 1797022897.520221,
+ "last_statement_date": "2026-12-11"
 }
