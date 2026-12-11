@@ -43,5 +43,20 @@
   "mint": "Xn9BNp5zxVMQ9wEzRGJpi2ncsFYN1bb9AhLJoVztAJM",
   "signature": "63vkBT9GWMTMmRmDqPeEzTsRRbpzPsLpywJmc7pgazcHobmD7ZeDhkMmHGfbuf5xqKiNoRCDn3j6xohaGYrVXYwY",
   "dry_run": false
+ },
+ {
+  "id": "26121122170cc",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larp or die",
+  "ticker": "LARPORDIE",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121122170cc.jpg",
+  "photo_source": "voorbeeld:img_3560.jpg",
+  "created": "2026-12-11 22:17:07",
+  "mint": "EuH2ZFsjMyCXKX1s5CD1Kp6g7HdncJcqyXhbrfbskt8S",
+  "signature": "642vxpkLyvbmZ8xzrS8UqebEV8gkf51RK6HMBheguodATquKR4XaUkX566T3d6eC1RZfW2Tjd944sYwDk1cc82Q6",
+  "dry_run": false
  }
 ]
