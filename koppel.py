@@ -49,9 +49,11 @@ def parse_key(raw):
 
 
 def main():
-    print("1 = ik heb al een wallet (private key van Phantom)\n2 = nieuwe wallet laten maken\n3 = ik heb al een PumpPortal API key")
+    print("1 = mijn Pump.fun-wallet koppelen (aanbevolen)\n2 = nieuwe losse wallet laten maken\n3 = ik heb al een PumpPortal API key")
     k = input("Keuze: ").strip()
     if k == "1":
+        print("\nJe private key haal je uit de Pump-app: Profile > menu (drie streepjes) > Settings > wallet gegevens kopieren.")
+        print("Plak hem alleen hier. Stuur hem nooit naar iemand.\n")
         key = getpass.getpass("Plak je private key (je ziet niets terwijl je plakt) en druk Enter: ").strip()
         try:
             kp, key = parse_key(key)
@@ -62,7 +64,7 @@ def main():
         set_env("WALLET_PRIVATE_KEY", key)
         set_env("WALLET_PUBLIC_KEY", str(kp.pubkey()))
         print(f"\nGekoppeld aan wallet: {kp.pubkey()}")
-        print("Controleer dat dit het adres is dat je verwacht en dat er een klein bedrag SOL op staat.")
+        print("Controleer dat dit hetzelfde adres is als de wallet op https://pump.fun/profile/limitlesslarp en dat er een klein bedrag SOL op staat.")
     elif k == "2":
         r = requests.get("https://pumpportal.fun/api/create-wallet", timeout=30)
         r.raise_for_status()
@@ -72,7 +74,7 @@ def main():
         secret = config.DATA / "WALLET-BEWAAR-DIT.txt"
         secret.write_text(json.dumps(w, indent=1), encoding="utf-8")
         print(f"\nKlaar. Stuur wat SOL naar dit adres (begin klein): {w['walletPublicKey']}")
-        print(f"Je private key staat in {secret} (staat in .gitignore). Importeer die in Phantom om de wallet en je coins als jouw Pump.fun-profiel te zien.")
+        print(f"Je private key staat in {secret} (staat in .gitignore). Let op: dit is een losse wallet, niet je Pump.fun-account.")
         print("Deel deze gegevens met niemand en zet ze nooit online.")
     elif k == "3":
         set_env("PUMPPORTAL_API_KEY", input("API key: ").strip())

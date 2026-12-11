@@ -2,7 +2,7 @@
   python main.py             loopt voor altijd (elke 45 min een coin, elke dag 16:00 New York een stelling)
   python main.py --once      voert alleen uit wat nu aan de beurt is en stopt (handig voor GitHub Actions later)
   python main.py --coin      forceer nu een coin
-  python main.py --statement forceer nu een stelling (met stemknoppen naar de agreelarp/disagreelarp coins)
+  python main.py --statement zet nu een stelling op de website (geen coin van de stelling)
   python main.py --market    ververs koersen/grafieken en bouw de website
   python main.py --build     bouw alleen de website opnieuw
 """
@@ -17,7 +17,7 @@ from stelling import statement
 from website import build as site, deploy
 from market import data as market
 
-VERSION = "2026-12-07-c"  # als dit niet in je PowerShell verschijnt bij het starten, draait er nog een oude versie
+VERSION = "2026-12-10-a"  # als dit niet in je PowerShell verschijnt bij het starten, draait er nog een oude versie
 
 
 def site_url(c):
@@ -59,12 +59,14 @@ def purge_dry_runs():
     keep = [c for c in cs if not str(c.get("mint", "")).startswith("DRYRUN")]
     mk = store.load(market.MARKET, {})
     demo = [k for k, v in mk.items() if v.get("demo")]
-    if len(keep) == len(cs) and not demo:
+    sts = store.load(site.STATEMENTS, [])
+    ids = {c["id"] for c in keep}
+    real = [x for x in sts if not x.get("dry_run") and ("statement_coin_id" not in x or x["statement_coin_id"] in ids)]
+    if len(keep) == len(cs) and not demo and len(real) == len(sts):
         return
     gone = [c for c in cs if c not in keep]
     store.save(store.COINS, keep)
-    ids = {c["id"] for c in keep}
-    store.save(site.STATEMENTS, [x for x in store.load(site.STATEMENTS, []) if x.get("statement_coin_id") in ids])
+    store.save(site.STATEMENTS, real)
     store.save(market.MARKET, {k: v for k, v in mk.items() if k not in demo})
     for c in gone:
         if c.get("image") and c["image"] not in ("agree.png", "disagree.png"):
@@ -107,14 +109,16 @@ def vote_coin(kind):
 
 
 def run_statement():
-    ensure_vote_coins()
+    """Zet alleen de stelling op de website. Er wordt GEEN coin van de stelling gemaakt."""
+    try:
+        ensure_vote_coins()  # alleen de twee vaste stemcoins, eenmalig
+    except Exception as ex:
+        log(f"stemcoins nog niet klaar, stelling wordt wel geplaatst: {ex}")
     s = statement.make_statement()
     log(f"stelling: {s['statement']}  (nieuws: {s['source']}: {s['headline']})")
-    c = coinmod.make_coin("statement", "statement", s["statement"])
-    launch(c, config.STATEMENT_DEV_BUY)
     sts = store.load(site.STATEMENTS, [])
     sts.append({"date": datetime.datetime.now(ZoneInfo(config.TIMEZONE)).strftime("%Y-%m-%d"), "statement": s["statement"],
-                "headline": s["headline"], "source": s["source"], "statement_coin_id": c["id"]})
+                "headline": s["headline"], "source": s["source"], "dry_run": config.DRY_RUN})
     store.save(site.STATEMENTS, sts)
     finish()
 

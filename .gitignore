@@ -3,3 +3,5 @@ data/WALLET-BEWAAR-DIT.txt
 data/bot.log
 __pycache__/
 *.pyc
+data/images/[0-9]*.jpg
+website/__pycache__/

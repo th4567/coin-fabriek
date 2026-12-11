@@ -37,7 +37,8 @@ button.btn{font:inherit;font-weight:800;cursor:pointer}
 .btn[aria-pressed=true]{outline:3px solid var(--text);outline-offset:3px}
 .after{margin:1.6rem 0 0;max-width:540px;padding:1.4rem 0 0;border-top:1px solid var(--line)}
 .after[hidden]{display:none}
-.after p{margin:0 0 .8rem}.after .go{grid-area:auto}
+.after p{margin:0 0 .8rem}.after .go{grid-area:auto}.after .votes{margin:0 0 .8rem}
+ul.list .poll .vote{margin:1rem 0 .4rem}
 .links{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.1rem 0 0}
 .btn.yes{background:var(--agree);color:#04140b;box-shadow:0 10px 30px -12px var(--agree)}
 .btn.no{background:var(--disagree);color:#1d0306;box-shadow:0 10px 30px -12px var(--disagree)}
@@ -85,7 +86,33 @@ code{word-break:break-all;color:var(--dim);font-size:.85rem}
 }
 </style></head><body>
 <div class="stage" style="--photo:url('img/bg-jet.jpg');--ar:2250/3866"><div class="backdrop"></div><div class="frame"><img src="img/bg-jet.jpg" alt="" fetchpriority="high" decoding="async"></div><div class="shade"></div></div>
-<header><a class="brand" href="index.html">limitlesslarp</a><a class="nav" href="index.html">Today</a><a class="nav" aria-current=page href="stellingen.html">Statements</a><a class="nav" href="coins.html">Coins</a><a class="nav" href="disclaimer.html">Disclaimer</a></header><main><p class="kicker">Archive</p><h1>Statements</h1><ul class="list"><li class="plain dim">No statements yet.</li></ul></main><script>
+<header><a class="brand" href="index.html">limitlesslarp</a><a class="nav" href="index.html">Today</a><a class="nav" aria-current=page href="stellingen.html">Statements</a><a class="nav" href="coins.html">Coins</a><a class="nav" href="disclaimer.html">Disclaimer</a><a class="nav" href="https://pump.fun/profile/limitlesslarp" target="_blank" rel="noopener">My Pump.fun ↗</a></header><main><p class="kicker">Archive</p><h1>Statements</h1><ul class="list"><li class="plain dim">No statements yet.</li></ul><script>
+(function(){var API='https://abacus.jasoncameron.dev',NS='limitlesslarp-votes-test',queue=Promise.resolve();
+function call(op,key){return fetch(API+'/'+op+'/'+NS+'/'+key,{cache:'no-store'}).then(function(r){
+  if(op==='get'&&r.status===404)return 0;if(!r.ok)throw new Error(r.status);return r.json().then(function(j){return j.value||0})})}
+document.querySelectorAll('[data-poll]').forEach(function(box){
+  var id=box.dataset.poll,k='poll-'+NS+'-'+id,btns=box.querySelectorAll('[data-vote]'),after=box.querySelector('.after'),
+      msg=box.querySelector('.msg'),st={choice:null,counted:null},busy=false;
+  try{st=JSON.parse(localStorage.getItem(k))||st}catch(e){}
+  function save(){try{localStorage.setItem(k,JSON.stringify(st))}catch(e){}}
+  function mark(){after.hidden=false;box.querySelector('.mine').textContent=st.choice;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.vote===st.choice)})}
+  function results(){return Promise.all(['ai','ao','di','do'].map(function(s){return call('get',id+'-'+s)})).then(function(v){
+    var a=Math.max(0,v[0]-v[1]),d=Math.max(0,v[2]-v[3]),n=a+d,p=n?Math.round(a/n*100):0,q=n?100-p:0;
+    box.querySelector('.bar .a').style.width=p+'%';box.querySelector('.bar .d').style.width=q+'%';
+    box.querySelector('.pa').textContent=p+'% agree';box.querySelector('.pd').textContent=q+'% disagree';
+    box.querySelector('.total').textContent=n+(n===1?' vote':' votes')})}
+  function send(){var v=st.choice,p=Promise.resolve();
+    if(st.counted===v)return p;
+    if(st.counted)p=call('hit',id+'-'+st.counted.charAt(0)+'o').then(function(){st.counted=null;save()});
+    return p.then(function(){return call('hit',id+'-'+v.charAt(0)+'i')}).then(function(){st.counted=v;save()})}
+  function run(){busy=true;mark();msg.textContent='';
+    queue=queue.then(send).then(results).catch(function(){msg.textContent='Could not reach the vote counter. Click your choice again in a moment.'})
+      .then(function(){busy=false})}
+  btns.forEach(function(b){b.addEventListener('click',function(){if(busy)return;st.choice=b.dataset.vote;save();run()})});
+  if(st.choice)run();
+})})();
+</script></main><script>
 (function(){var d=document.documentElement,h=document.querySelector('header'),t=false;d.classList.add('js');
 function u(){var m=Math.max(1,document.body.scrollHeight-innerHeight),y=scrollY;d.style.setProperty('--p',Math.min(1,y/m).toFixed(4));
 h.classList.toggle('scrolled',y>12);t=false}

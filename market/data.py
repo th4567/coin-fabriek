@@ -1,5 +1,5 @@
-"""Haalt koersdata op voor de grafiekjes en de stemmen (GeckoTerminal, reserve: DexScreener). Geen API key nodig.
-Stemmen = marktwaarde van de agree-coin tegenover de disagree-coin."""
+"""Haalt koersdata op voor de grafiekjes (GeckoTerminal, reserve: DexScreener). Geen API key nodig.
+(De stemmen op de site komen niet hiervandaan, zie website/build.py.)"""
 import time, random, math
 import requests
 import config

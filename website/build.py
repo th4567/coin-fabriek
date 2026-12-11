@@ -1,5 +1,6 @@
 """Bouwt de statische website (gratis te hosten op GitHub Pages).
 Elke pagina toont een van jouw foto's in volle hoogte (niet bijgesneden tot een stukje), met een rustig scroll-effect."""
+import hashlib
 import html
 from pathlib import Path
 from PIL import Image
@@ -47,7 +48,8 @@ button.btn{font:inherit;font-weight:800;cursor:pointer}
 .btn[aria-pressed=true]{outline:3px solid var(--text);outline-offset:3px}
 .after{margin:1.6rem 0 0;max-width:540px;padding:1.4rem 0 0;border-top:1px solid var(--line)}
 .after[hidden]{display:none}
-.after p{margin:0 0 .8rem}.after .go{grid-area:auto}
+.after p{margin:0 0 .8rem}.after .go{grid-area:auto}.after .votes{margin:0 0 .8rem}
+ul.list .poll .vote{margin:1rem 0 .4rem}
 .links{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.1rem 0 0}
 .btn.yes{background:var(--agree);color:#04140b;box-shadow:0 10px 30px -12px var(--agree)}
 .btn.no{background:var(--disagree);color:#1d0306;box-shadow:0 10px 30px -12px var(--disagree)}
@@ -114,6 +116,8 @@ def _ar(name):
 def page(fname, title, body, bg, current=""):
     nav = "".join(f'<a class="nav"{" aria-current=page" if current == f else ""} href="{f}.html">{lab}</a>'
                   for f, lab in (("index", "Today"), ("stellingen", "Statements"), ("coins", "Coins"), ("disclaimer", "Disclaimer")))
+    if config.PROFILE_URL:
+        nav += f'<a class="nav" href="{e(config.PROFILE_URL)}" target="_blank" rel="noopener">My Pump.fun ↗</a>'
     img = f"img/bg-{bg}.jpg"
     (OUT / f"{fname}.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07070a"><title>{e(title)}</title>
@@ -132,12 +136,14 @@ def buy_url(c):
 
 def thumb(c):
     src = config.IMAGES / c["image"] if c.get("image") else None
-    if not src or not src.exists():
+    if not src:
         return ""
     d = OUT / "img" / "coins"
     d.mkdir(parents=True, exist_ok=True)
     dst = d / (src.stem + ".jpg")
     if not dst.exists():
+        if not src.exists():
+            return ""
         im = Image.open(src).convert("RGB")
         im.thumbnail((1000, 1000), Image.LANCZOS)
         im.save(dst, quality=94, subsampling=0)
@@ -177,17 +183,59 @@ def mk(c, MK):
     return MK.get(c.get("mint", ""), {})
 
 
-def votes_html(a, d, MK, compact=False):
-    am = (mk(a, MK).get("mcap") or 0) if a else 0
-    dm = (mk(d, MK).get("mcap") or 0) if d else 0
-    demo = (mk(a, MK).get("demo") or mk(d, MK).get("demo")) if a and d else False
-    if am + dm <= 0:
-        return '<div class="votes"><small>No votes yet. The first buyers decide the score.</small></div>'
-    pa = round(am / (am + dm) * 100)
-    tag = '<span class="demo">demo</span>' if demo else ""
-    return (f'<div class="votes"><div class="bar"><i class="a" style="width:{pa}%"></i><i class="d" style="width:{100-pa}%"></i></div>'
-            f'<div class="nums"><span>{pa}% agree</span><span>{100-pa}% disagree</span></div>'
-            f'<small>Share of the total market cap of agreelarp and disagreelarp{tag}</small></div>')
+# Stemmen: gratis teller zonder account (Abacus). Per stelling vier tellers die alleen omhoog gaan:
+# agree-in, agree-uit, disagree-in, disagree-uit. Stand = in - uit; zo kan iemand zijn stem aanpassen.
+VOTE_API = "https://abacus.jasoncameron.dev"
+
+VOTE_JS = """
+(function(){var API='__API__',NS='__NS__',queue=Promise.resolve();
+function call(op,key){return fetch(API+'/'+op+'/'+NS+'/'+key,{cache:'no-store'}).then(function(r){
+  if(op==='get'&&r.status===404)return 0;if(!r.ok)throw new Error(r.status);return r.json().then(function(j){return j.value||0})})}
+document.querySelectorAll('[data-poll]').forEach(function(box){
+  var id=box.dataset.poll,k='poll-'+NS+'-'+id,btns=box.querySelectorAll('[data-vote]'),after=box.querySelector('.after'),
+      msg=box.querySelector('.msg'),st={choice:null,counted:null},busy=false;
+  try{st=JSON.parse(localStorage.getItem(k))||st}catch(e){}
+  function save(){try{localStorage.setItem(k,JSON.stringify(st))}catch(e){}}
+  function mark(){after.hidden=false;box.querySelector('.mine').textContent=st.choice;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.vote===st.choice)})}
+  function results(){return Promise.all(['ai','ao','di','do'].map(function(s){return call('get',id+'-'+s)})).then(function(v){
+    var a=Math.max(0,v[0]-v[1]),d=Math.max(0,v[2]-v[3]),n=a+d,p=n?Math.round(a/n*100):0,q=n?100-p:0;
+    box.querySelector('.bar .a').style.width=p+'%';box.querySelector('.bar .d').style.width=q+'%';
+    box.querySelector('.pa').textContent=p+'% agree';box.querySelector('.pd').textContent=q+'% disagree';
+    box.querySelector('.total').textContent=n+(n===1?' vote':' votes')})}
+  function send(){var v=st.choice,p=Promise.resolve();
+    if(st.counted===v)return p;
+    if(st.counted)p=call('hit',id+'-'+st.counted.charAt(0)+'o').then(function(){st.counted=null;save()});
+    return p.then(function(){return call('hit',id+'-'+v.charAt(0)+'i')}).then(function(){st.counted=v;save()})}
+  function run(){busy=true;mark();msg.textContent='';
+    queue=queue.then(send).then(results).catch(function(){msg.textContent='Could not reach the vote counter. Click your choice again in a moment.'})
+      .then(function(){busy=false})}
+  btns.forEach(function(b){b.addEventListener('click',function(){if(busy)return;st.choice=b.dataset.vote;save();run()})});
+  if(st.choice)run();
+})})();
+"""
+
+
+def vote_script():
+    ns = "limitlesslarp-votes" + ("-test" if config.DRY_RUN else "")  # proefstemmen komen nooit op de echte site
+    return "<script>" + VOTE_JS.replace("__API__", VOTE_API).replace("__NS__", ns) + "</script>"
+
+
+def poll_id(s):
+    return s["date"] + "-" + hashlib.md5(s["statement"].encode("utf-8")).hexdigest()[:8]
+
+
+def vote_widget(s, A, D):
+    """Knoppen; na een stem: procentenbalk (groen/rood) en daaronder de links naar beide coins."""
+    links = "".join(f'<a class="btn ghost" href="{buy_url(x)}">{lab} ↗</a>' for x, lab in ((A, "Buy agreelarp"), (D, "Buy disagreelarp")) if x)
+    return (f'<div class="poll" data-poll="{e(poll_id(s))}">'
+            '<div class="vote"><button class="btn yes" data-vote="agree" aria-pressed="false">Agree</button>'
+            '<button class="btn no" data-vote="disagree" aria-pressed="false">Disagree</button></div>'
+            '<div class="after" hidden><p>You voted <b class="mine"></b>. You can still change your vote.</p>'
+            '<div class="votes"><div class="bar"><i class="a" style="width:0"></i><i class="d" style="width:0"></i></div>'
+            '<div class="nums"><span class="pa">– agree</span><span class="pd">– disagree</span></div><small class="total"></small></div>'
+            '<p class="msg dim" role="status"></p>'
+            f'<div class="links">{links}</div></div></div>')
 
 
 def vote_coin_of(kind):
@@ -239,19 +287,11 @@ def build():
     # voorpagina
     A, D = vote_coin_of("agree"), vote_coin_of("disagree")
     if latest:
-        links = "".join(f'<a class="btn ghost" href="{buy_url(x)}">{lab} ↗</a>' for x, lab in ((A, "Buy agreelarp"), (D, "Buy disagreelarp")) if x)
         head = (f'<p class="kicker">Today\'s statement</p><h1>{e(latest["statement"])}</h1>'
                 f'{"<p class=dim>In the news: " + e(latest["headline"]) + " (" + e(latest.get("source", "")) + ")</p>" if latest.get("headline") else ""}'
-                '<div class="vote"><button class="btn yes" data-vote="agree" aria-pressed="false">Agree</button>'
-                '<button class="btn no" data-vote="disagree" aria-pressed="false">Disagree</button></div>'
-                f'<div class="after" id="after" hidden><p>You voted <b id="myvote"></b>. Back your side by buying its coin:</p>'
-                f'<div class="links">{links}</div>{votes_html(A, D, MK)}</div>'
-                '<noscript><style>#after[hidden]{display:block}</style></noscript>'
-                f'<script>(function(){{var k="vote-{e(latest["date"])}",p=document.getElementById("after"),b=document.querySelectorAll("[data-vote]");'
-                'function show(v){p.hidden=false;document.getElementById("myvote").textContent=v;b.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.vote===v)})}'
-                'try{var s=localStorage.getItem(k);if(s)show(s)}catch(e){}'
-                'b.forEach(function(x){x.addEventListener("click",function(){try{localStorage.setItem(k,x.dataset.vote)}catch(e){}show(x.dataset.vote)})})})();</script>'
-                '<p class="dim" style="margin-top:1.4rem">A new statement drops every day at 16:00 New York time. Results show up after you vote.</p>')
+                f'{vote_widget(latest, A, D)}'
+                '<p class="dim" style="margin-top:1.4rem">A new statement drops every day at 16:00 New York time. Results show up after you vote.</p>'
+                f'{vote_script()}')
     else:
         head = '<p class="kicker">Coming up</p><h1>The first statement drops at 16:00 New York time.</h1>'
     stats = (f'<dl class="stats"><div><dt>Coins</dt><dd>{len(allc)}</dd></div><div><dt>Statements</dt><dd>{len(sts)}</dd></div>'
@@ -260,9 +300,9 @@ def build():
     page("index", f"{config.BRAND}", head + stats + (f'<h2>Latest coins</h2>{account_link()}<ul class="list">{recent}</ul>' if recent else ""), PAGE_BG["index"], "index")
 
     # stellingen + coins overzicht
-    st_html = "".join(f'<li class="reveal plain"><a href="{buy_url(byid[s["statement_coin_id"]]) if s.get("statement_coin_id") in byid else "#"}" style="font-weight:800;font-size:1.15rem;text-decoration:none">{e(s["statement"])}</a>'
-                      f'<div class="t" style="color:var(--dim);font-size:.88rem">{e(s["date"])}</div></li>' for s in reversed(sts)) or '<li class="plain dim">No statements yet.</li>'
-    page("stellingen", "Statements", f'<p class="kicker">Archive</p><h1>Statements</h1><ul class="list">{st_html}</ul>', PAGE_BG["stellingen"], "stellingen")
+    st_html = "".join(f'<li class="plain"><div style="font-weight:800;font-size:1.15rem">{e(s["statement"])}</div>'
+                      f'<div class="dim" style="font-size:.88rem">{e(s["date"])}</div>{vote_widget(s, A, D)}</li>' for s in reversed(sts)) or '<li class="plain dim">No statements yet.</li>'
+    page("stellingen", "Statements", f'<p class="kicker">Archive</p><h1>Statements</h1><ul class="list">{st_html}</ul>{vote_script()}', PAGE_BG["stellingen"], "stellingen")
     page("coins", "Coins", f'<p class="kicker">Everything launched</p><h1>All coins</h1>{account_link()}<ul class="list">{"".join(li(c, MK) for c in reversed(allc)) or "<li class=plain>No coins yet.</li>"}</ul>', PAGE_BG["coins"], "coins")
 
     # disclaimer: alleen op deze ene pagina
