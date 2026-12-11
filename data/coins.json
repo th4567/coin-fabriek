@@ -58,5 +58,20 @@
   "mint": "EuH2ZFsjMyCXKX1s5CD1Kp6g7HdncJcqyXhbrfbskt8S",
   "signature": "642vxpkLyvbmZ8xzrS8UqebEV8gkf51RK6HMBheguodATquKR4XaUkX566T3d6eC1RZfW2Tjd944sYwDk1cc82Q6",
   "dry_run": false
+ },
+ {
+  "id": "2612112332b43",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larp mode on",
+  "ticker": "LARPMODEON",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612112332b43.jpg",
+  "photo_source": "voorbeeld:img_3581.jpg",
+  "created": "2026-12-11 23:32:57",
+  "mint": "DuReZhtsuKKGC8vPkD18cp97ZBSphSEAkrdn69HPwbYc",
+  "signature": "2W2QUVEj1aNJ3s84XUyCjPxgKxcwBGMwcRGZEUKYsCzmkJFT8SRv8PM1M2eFwSFWSDkX83yqt4Srbi95vHrXo3eg",
+  "dry_run": false
  }
 ]
