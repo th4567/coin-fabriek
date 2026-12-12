@@ -223,5 +223,20 @@
   "mint": "Bw5dy9gGq5PFsFjmcdjsY2FtLF6wvgQxbpRRHLyPhk6P",
   "signature": "mTCmkKhGD2NQEHApeuRbxz496jj8pnU3h8HtzBiSdJ9uKdzdH5Jco2uWc6FF4voEteHQUoCxGwmZYx47WQRmfH9",
   "dry_run": false
+ },
+ {
+  "id": "2612121522906",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "L@rp L@rp",
+  "ticker": "LARP2",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612121522906.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Luxury_Boats_in_Port_Vell_in_Barcelona-3.jpg/1920px-Luxury_Boats_in_Port_Vell_in_Barcelona-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-12 15:22:15",
+  "mint": "84xa7DQqSbAuz6PDYuoEfHeJk4kd9LRpE5FmrND4j1dZ",
+  "signature": "2yhmnvinaBA9KtTkBrqVxn5MeFJiCXEYknC9Dv8H4uJuwnKqdxgu1pvnsRWjG42ARa7ZZNtZ66QVgmmFqu7HxKd1",
+  "dry_run": false
  }
 ]
