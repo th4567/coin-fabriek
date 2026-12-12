@@ -133,5 +133,20 @@
   "mint": "13n26aS3PAwaXbw3nBQH9Hi6wF5p8hoNBB9H6FX5RNi3",
   "signature": "1pDyVL6z9nAznpXWKTrKraoPxNzHeBcp8Q1JKeS4oqgCfEXH6MVsfy5eUE2XrdghLTyqNaajP168qdPDoZaWiF1",
   "dry_run": false
+ },
+ {
+  "id": "26121207157ff",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "l4rp the lifestyle",
+  "ticker": "LATHLI",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121207157ff.jpg",
+  "photo_source": "voorbeeld:img_3568.jpg",
+  "created": "2026-12-12 07:15:07",
+  "mint": "5HW5Mkha3J2rcvQ6RbEg2cpAzTmSH5ByjQVUbVMMwuro",
+  "signature": "66oiNN9gAzSZwUjPebHgm3TVoc7EPURzhaSVfxkQnSPmx5a2RXmAUPZFiiiM91DY31GsKzgs9FHAg8jmxrwwkQ6H",
+  "dry_run": false
  }
 ]
