@@ -148,5 +148,20 @@
   "mint": "5HW5Mkha3J2rcvQ6RbEg2cpAzTmSH5ByjQVUbVMMwuro",
   "signature": "66oiNN9gAzSZwUjPebHgm3TVoc7EPURzhaSVfxkQnSPmx5a2RXmAUPZFiiiM91DY31GsKzgs9FHAg8jmxrwwkQ6H",
   "dry_run": false
+ },
+ {
+  "id": "2612120856a85",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Just larp it",
+  "ticker": "JUSTLARPIT",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612120856a85.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sorghums_-_sure_money_crops_%281914%29_%2814779875335%29.jpg/1920px-Sorghums_-_sure_money_crops_%281914%29_%2814779875335%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-12 08:56:26",
+  "mint": "EeELcaTCF7c9V9oGuU1zNUDK4QtYVT2vrZZ1fWroMdbS",
+  "signature": "3dN51RTgS66SPsE3LBP84eKsBSrkw9USMoVYjRZriGvrMHGgY68Pv6uN8N6H3USUCR6CsFwfYm7suw19BavVvNtX",
+  "dry_run": false
  }
 ]
