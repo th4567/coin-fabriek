@@ -125,7 +125,7 @@ def snap_caption(im, text, size=1000):
     fs = 260
     while fs > 40:
         font = _font(fs)
-        if d.textlength(text, font=font) <= size * 0.90:
+        if d.textlength(text, font=font) <= size * 0.60:
             break
         fs -= 4
     bar = int(fs * 1.55)
