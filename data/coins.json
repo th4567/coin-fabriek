@@ -328,5 +328,20 @@
   "mint": "FV2YGU7K6GQcUuPNPiq83TFxk4ZVAJscZMS3Umi65iki",
   "signature": "3AS1rvptmwSDApgLG5DFaiuqojzLaQrmAYpYVEbPC5oXHMyzVzYJ5aVrGFXBsqA9Lz8oGoeEpHAGx2GGX5yqrqtB",
   "dry_run": false
+ },
+ {
+  "id": "261212234360c",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "keep larping",
+  "ticker": "KELA",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "261212234360c.jpg",
+  "photo_source": "voorbeeld:img_3571.jpg",
+  "created": "2026-12-12 23:43:35",
+  "mint": "Ywed5L52FR76VF2i8UgWptcrE4VEomKfWb7dW53A14s",
+  "signature": "2sYdKBVkQD8xg8Tg9guzv1FzaWm2hV7E1Rbhxg8MD3vvL2tSTny5MyfdFx17gakXycMV8CWm9WfuK8pksNczxL1E",
+  "dry_run": false
  }
 ]
