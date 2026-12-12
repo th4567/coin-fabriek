@@ -208,5 +208,20 @@
   "mint": "8NEKs3A73eDztHha2pA3h41LdUcbcRqNEHwVtekDvBFR",
   "signature": "jpJviLZZxMax2ouokvG8cRmv5agSUeZDAA2X8doYZEvAVPZQi8DStLfXASpKJxcfrwi2j6yH8DNqcGdFeM3RLWh",
   "dry_run": false
+ },
+ {
+  "id": "261212140634a",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Iarp harder",
+  "ticker": "IARPHARDER",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "261212140634a.jpg",
+  "photo_source": "voorbeeld:img_3600.jpg",
+  "created": "2026-12-12 14:06:59",
+  "mint": "Bw5dy9gGq5PFsFjmcdjsY2FtLF6wvgQxbpRRHLyPhk6P",
+  "signature": "mTCmkKhGD2NQEHApeuRbxz496jj8pnU3h8HtzBiSdJ9uKdzdH5Jco2uWc6FF4voEteHQUoCxGwmZYx47WQRmfH9",
+  "dry_run": false
  }
 ]
