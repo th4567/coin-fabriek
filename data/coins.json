@@ -268,5 +268,20 @@
   "mint": "28VTejPpsR7yrFLH6DcscakH1Bj48zJkhe1yPP7QH5TC",
   "signature": "3opNL3fmdEsmL8p1Y8FMNMKRJN7CQEUxe89F225cFpX6CsKnRMAHN68wH5Qj19rPT4JVm8JTnhhjHfRd3HxdVXpq",
   "dry_run": false
+ },
+ {
+  "id": "2612121843c84",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Fake Rolex Real Hustle",
+  "ticker": "FRRH",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612121843c84.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Lamborghini_Countach_25th_Anniversary_at_night_rear.JPG/1920px-Lamborghini_Countach_25th_Anniversary_at_night_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-12 18:43:27",
+  "mint": "79csXNgKrAvuzSAoNLfmXRNMJfjDoeMejTke6WxCDNsd",
+  "signature": "3BQ3JBUCKY5e91CEyp2JeivbJKK6pngymsWvhiMMmP9e4B4u6hyvtsV6QRs6WkBpGBkraHXLneXwHYvdVoiwtaqA",
+  "dry_run": false
  }
 ]
