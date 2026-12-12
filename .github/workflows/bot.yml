@@ -28,6 +28,8 @@ jobs:
           DRY_RUN: "false"
           DEPLOY: "false"
           COIN_INTERVAL_MIN: "45"
+                    NORMAL_DEV_BUY_SOL: "0.03"
+          STATEMENT_DEV_BUY_SOL: "0.03"
           WALLET_PRIVATE_KEY: ${{ secrets.WALLET_PRIVATE_KEY }}
           WALLET_PUBLIC_KEY: ${{ secrets.WALLET_PUBLIC_KEY }}
           SITE_URL: ${{ secrets.SITE_URL }}
