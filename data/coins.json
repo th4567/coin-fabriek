@@ -238,5 +238,20 @@
   "mint": "84xa7DQqSbAuz6PDYuoEfHeJk4kd9LRpE5FmrND4j1dZ",
   "signature": "2yhmnvinaBA9KtTkBrqVxn5MeFJiCXEYknC9Dv8H4uJuwnKqdxgu1pvnsRWjG42ARa7ZZNtZ66QVgmmFqu7HxKd1",
   "dry_run": false
+ },
+ {
+  "id": "261212163684e",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larping is a lifestyle",
+  "ticker": "LIAL",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "261212163684e.jpg",
+  "photo_source": "wikimedia:https://upload.wikimedia.org/wikipedia/commons/b/b5/LeMans_PitStop2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "created": "2026-12-12 16:36:20",
+  "mint": "8jHaH56oE5HTUS3sN7p4YprHqeYvXQxsgKU6pC3L7Vht",
+  "signature": "XPg94WKzYg3b6xj83sht4tvjzMeSyCoTrFaQi43ZffnYSRhSi6F9MCXYTRDCDG9hDGnJSVm9BBHubkr7Mb6wHDJ",
+  "dry_run": false
  }
 ]
