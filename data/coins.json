@@ -103,5 +103,20 @@
   "mint": "95kz4F1w8AdHLJ8GosMTNxR61mj7y9F1kpbkAqC86wbJ",
   "signature": "4CYHV9cUuCaKbATpbnoKoL2FFF4WHS5sVWnvhGZDNeGzv8PfJBArpNWixuE89tpwWJ69okCoL9xScW8JPhVcTpMc",
   "dry_run": false
+ },
+ {
+  "id": "2612120413deb",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Larp Till I Make It",
+  "ticker": "LTIMI",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612120413deb.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/CBP_%40_RNC_%2828734688196%29.jpg/1920px-CBP_%40_RNC_%2828734688196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-12 04:13:54",
+  "mint": "79GUc7woNTPhgzqwqhiSzwa6HW8VZhojaK39QWrJiAqY",
+  "signature": "XJ9VhR8HyTuhafGDsQvwv3DpbhGe9XtjP9LCghZAd4yL9ogkBDgkLpK2tKBsFtXQx3qjcjtjHbkVcp3Y7PZEbx3",
+  "dry_run": false
  }
 ]
