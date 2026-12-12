@@ -163,5 +163,20 @@
   "mint": "EeELcaTCF7c9V9oGuU1zNUDK4QtYVT2vrZZ1fWroMdbS",
   "signature": "3dN51RTgS66SPsE3LBP84eKsBSrkw9USMoVYjRZriGvrMHGgY68Pv6uN8N6H3USUCR6CsFwfYm7suw19BavVvNtX",
   "dry_run": false
+ },
+ {
+  "id": "26121210134eb",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Larp Larp Larp",
+  "ticker": "LARP3",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121210134eb.jpg",
+  "photo_source": "voorbeeld:img_3556.jpg",
+  "created": "2026-12-12 10:13:54",
+  "mint": "5CBgiozv9fUrXFtgixkGEAhs2WniUWqHvVET9AHsTkqt",
+  "signature": "2L246SuGLxv4zJDYpkXQswaHY1475DVo6VfDYhXAUHef4SEY4HUyYWpUSKKpL63s6MzCprgreYCvdYH5ytDGKix",
+  "dry_run": false
  }
 ]
