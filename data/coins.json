@@ -193,5 +193,20 @@
   "mint": "Fh4Xp2Ay9zvZP6XMjTHJcA7CDRHHUn5RWTVCi4rzxWB2",
   "signature": "4xztm3M6md3uGtwHwg9L5DjBqA181JxC4PGzw7h2A3vps9NDMNCmnpyWkeoMSoXp4GKGE9A3j9ctD1ML3B6eCYmL",
   "dry_run": false
+ },
+ {
+  "id": "2612121240550",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "i larp therefore i am",
+  "ticker": "ILTIA",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612121240550.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Scenic_marina_view_with_luxury_yachts_and_mountain_backdrop.jpg/1920px-Scenic_marina_view_with_luxury_yachts_and_mountain_backdrop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-12 12:40:05",
+  "mint": "8NEKs3A73eDztHha2pA3h41LdUcbcRqNEHwVtekDvBFR",
+  "signature": "jpJviLZZxMax2ouokvG8cRmv5agSUeZDAA2X8doYZEvAVPZQi8DStLfXASpKJxcfrwi2j6yH8DNqcGdFeM3RLWh",
+  "dry_run": false
  }
 ]
