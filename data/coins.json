@@ -88,5 +88,20 @@
   "mint": "BCnh5jfoYDSVTR4jM7WM5c7ghkRYVTudbieAXiVo246m",
   "signature": "3sSF6tsqHGYgMLibJPK4XXwCi7MtrQ4MNVVHFVevaZLeeWV6ugQyHAvakVa9nzwBV3tm1YngUMSCCs7cGARWNX9h",
   "dry_run": false
+ },
+ {
+  "id": "261212023133d",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "l4rp!",
+  "ticker": "LARP",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "261212023133d.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Luxury_yacht_docked_at_marina_with_modern_buildings_and_mountains_under_a_soft_evening_sky.jpg/1920px-Luxury_yacht_docked_at_marina_with_modern_buildings_and_mountains_under_a_soft_evening_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-12 02:31:35",
+  "mint": "95kz4F1w8AdHLJ8GosMTNxR61mj7y9F1kpbkAqC86wbJ",
+  "signature": "4CYHV9cUuCaKbATpbnoKoL2FFF4WHS5sVWnvhGZDNeGzv8PfJBArpNWixuE89tpwWJ69okCoL9xScW8JPhVcTpMc",
+  "dry_run": false
  }
 ]
