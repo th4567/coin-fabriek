@@ -298,5 +298,20 @@
   "mint": "JBkxK4qAwLBznYaSh93KWxe8qqGKr8b76UCs3ng53wZE",
   "signature": "2dL65JAnJjqUUspRsHWS9NrYYRNthiAeKA3ZBr6WJPf9Fa32WWk4tyBF3L5GgMKCFEarAHXgmu2xKNEuBS367xVo",
   "dry_run": false
+ },
+ {
+  "id": "26121221246e5",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "l1mitlesslarp",
+  "ticker": "LMTLSSLRP",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121221246e5.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Luxury_yacht_Senses_1.JPG/1920px-Luxury_yacht_Senses_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-12 21:24:57",
+  "mint": "9BVBJyLqwY8au76LKiSzbJRx4sYit7iBaWdoHMEovvGd",
+  "signature": "3ZUxcUyPceivcJGLBwJvZESCpuQyc6FMkB3Ae1yRZ6dsjNxVqnNVBN5aPw7DyuJAKnMzZB7Y1bBYk1KzZpH4jgA1",
+  "dry_run": false
  }
 ]
