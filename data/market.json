@@ -4,72 +4,70 @@
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "9NhZoMF5g8HEwg477zRt4CSGyHR7GJrPDsR2y85cXwvY": {
   "series": [],
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "BGyns18kL2PXQiBvSrJAJWVbX79cAULSr3Bzm8QpDiFp": {
   "series": [],
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "EuH2ZFsjMyCXKX1s5CD1Kp6g7HdncJcqyXhbrfbskt8S": {
   "series": [],
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "DuReZhtsuKKGC8vPkD18cp97ZBSphSEAkrdn69HPwbYc": {
   "series": [],
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "BCnh5jfoYDSVTR4jM7WM5c7ghkRYVTudbieAXiVo246m": {
   "series": [],
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "95kz4F1w8AdHLJ8GosMTNxR61mj7y9F1kpbkAqC86wbJ": {
   "series": [],
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "79GUc7woNTPhgzqwqhiSzwa6HW8VZhojaK39QWrJiAqY": {
   "series": [],
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "13n26aS3PAwaXbw3nBQH9Hi6wF5p8hoNBB9H6FX5RNi3": {
-  "series": [
-   1.6206712922096039e-06
-  ],
-  "mcap": 1620.671292,
+  "series": [],
+  "mcap": 1622.36,
   "h24": 0.07,
   "change": 0.07,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "5HW5Mkha3J2rcvQ6RbEg2cpAzTmSH5ByjQVUbVMMwuro": {
   "series": [],
   "mcap": null,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
  },
  "EeELcaTCF7c9V9oGuU1zNUDK4QtYVT2vrZZ1fWroMdbS": {
   "series": [
@@ -78,6 +76,15 @@
   "mcap": 1618.279096,
   "h24": -0.28,
   "change": -0.28,
-  "ts": 1797070439.053153
+  "ts": 1797075516.951246
+ },
+ "5CBgiozv9fUrXFtgixkGEAhs2WniUWqHvVET9AHsTkqt": {
+  "series": [
+   1.6250680781920399e-06
+  ],
+  "mcap": 1625.068078,
+  "h24": 0.0,
+  "change": 0.0,
+  "ts": 1797075516.951246
  }
 }
