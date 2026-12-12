@@ -118,5 +118,20 @@
   "mint": "79GUc7woNTPhgzqwqhiSzwa6HW8VZhojaK39QWrJiAqY",
   "signature": "XJ9VhR8HyTuhafGDsQvwv3DpbhGe9XtjP9LCghZAd4yL9ogkBDgkLpK2tKBsFtXQx3qjcjtjHbkVcp3Y7PZEbx3",
   "dry_run": false
+ },
+ {
+  "id": "2612120549647",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "IARP",
+  "ticker": "IARP",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612120549647.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Rolls-Royce_Phantom_VIII_Black_%2815%29.jpg/1920px-Rolls-Royce_Phantom_VIII_Black_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-12 05:49:42",
+  "mint": "13n26aS3PAwaXbw3nBQH9Hi6wF5p8hoNBB9H6FX5RNi3",
+  "signature": "1pDyVL6z9nAznpXWKTrKraoPxNzHeBcp8Q1JKeS4oqgCfEXH6MVsfy5eUE2XrdghLTyqNaajP168qdPDoZaWiF1",
+  "dry_run": false
  }
 ]
