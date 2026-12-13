@@ -493,5 +493,20 @@
   "mint": "H1ntMbvNogNeViXmG5uLPRBoksu6HQt83HzXyeE1h47R",
   "signature": "4wDTbEE85BNk1P8omdknvmJHHCT2xQDteFBBM2V6i5A6VD9wtLNi9smgf1BMYw655Az4DnWmZWX7VDEqtm6APMoe",
   "dry_run": false
+ },
+ {
+  "id": "2612131725554",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larp your way up",
+  "ticker": "LYWU",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612131725554.jpg",
+  "photo_source": "voorbeeld:img_3589.jpg",
+  "created": "2026-12-13 17:25:12",
+  "mint": "DNy36ax97mYBryL4XW8eFB1MkqTCHjVMWCkiLQgWpa5Q",
+  "signature": "W6HYsymc717g7MHYoCz7Fg3Mxo3Ao9G3mD9T478sw43FjyVEFNm2dYk5QduLyCXSP5TAf2bPXpD1zxQ7WC3dt5K",
+  "dry_run": false
  }
 ]
