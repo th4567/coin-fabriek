@@ -568,5 +568,20 @@
   "mint": "FYHCmDXGTbvJVyBXrur3kL5Zykg7BkYsJvN3spwroMXr",
   "signature": "47uv5NE3mFa7WMVzom2c1ygU39Z3M8dYV7FPkWnJ37YXbSCApBPqBsM4bb77FY5RzfCmREo4iTh73g21hEEmk48f",
   "dry_run": false
+ },
+ {
+  "id": "2612132307187",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Iarp larp",
+  "ticker": "IARPLARP",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612132307187.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Miami_Concours_parking.jpg/1920px-Miami_Concours_parking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-13 23:07:09",
+  "mint": "5RiiWAjn6zhtHxxnyweNQ19Z6SFd3iwPj9NbUcHkJY9g",
+  "signature": "FAMpBAEVJoSUeyiSQ6PdZySJsV2foCPCyErJ9nHbGojtXDCSnjDRE46KkGFEqsP6Q34XcXcxJD2wHAKaMt1v7Gf",
+  "dry_run": false
  }
 ]
