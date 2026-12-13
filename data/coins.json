@@ -343,5 +343,20 @@
   "mint": "Ywed5L52FR76VF2i8UgWptcrE4VEomKfWb7dW53A14s",
   "signature": "2sYdKBVkQD8xg8Tg9guzv1FzaWm2hV7E1Rbhxg8MD3vvL2tSTny5MyfdFx17gakXycMV8CWm9WfuK8pksNczxL1E",
   "dry_run": false
+ },
+ {
+  "id": "26121301000c9",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larp or nothing",
+  "ticker": "LAORNO",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121301000c9.jpg",
+  "photo_source": "voorbeeld:img_3582.jpg",
+  "created": "2026-12-13 01:00:45",
+  "mint": "DTh5zqrR1qpYTXYwwLaNXUaqidgDqyLJ722DQShPhaSx",
+  "signature": "4xA6MzUFmYqadYPbvBoPfWtHwjgG9qem8oXpwcjfuy19PA4suEM1Sfy4DZBt6sTdaT3XVX67gKe1sBuEdf8GFNTi",
+  "dry_run": false
  }
 ]
