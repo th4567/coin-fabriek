@@ -403,5 +403,20 @@
   "mint": "538pRJouC6UFqUCPCiyf67tW6tkcQgM2iKMtCUJXFXB8",
   "signature": "4spGiPhyq16LJWn9PTYneDJkAHfsLwsEp7U71KNvc7jyQYr9A6rCcFGSDjZt9zoFrhzFneiZ5ZP5EG6RxdZfDEsZ",
   "dry_run": false
+ },
+ {
+  "id": "26121309191f9",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larp until they believe it",
+  "ticker": "LUTBI",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121309191f9.jpg",
+  "photo_source": "wikimedia:https://upload.wikimedia.org/wikipedia/commons/0/09/Rolex_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "created": "2026-12-13 09:19:06",
+  "mint": "GR6oUTWhPxUCc819gHrqdFUvjhNFZPv2GyJ5PRo5jPy7",
+  "signature": "YnnFMfMeWte6rceiMyVsfX5J4G57K6haj1XB1YCnGJCsj6b9YibNikyGWUTtW4kPf6q4TWoMeRvKmhf41ETcDCY",
+  "dry_run": false
  }
 ]
