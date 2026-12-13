@@ -418,5 +418,20 @@
   "mint": "GR6oUTWhPxUCc819gHrqdFUvjhNFZPv2GyJ5PRo5jPy7",
   "signature": "YnnFMfMeWte6rceiMyVsfX5J4G57K6haj1XB1YCnGJCsj6b9YibNikyGWUTtW4kPf6q4TWoMeRvKmhf41ETcDCY",
   "dry_run": false
+ },
+ {
+  "id": "2612131055117",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Larp szn",
+  "ticker": "LARPSZN",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612131055117.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mclaren_P1%2C_Basel_02.jpg/1920px-Mclaren_P1%2C_Basel_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-13 10:55:07",
+  "mint": "GALLQiPqNUVVc7CbpuhAc3eCU16aeMESBNEXEyWW4LJS",
+  "signature": "4JoLABQLvpaSfh3CpF1B5Loc6a2QKGUNTcmM9D2BK2VrhTHYBsGfueQmMJfJZFnQN7G2gXDMUTMcEVoRv1ADarva",
+  "dry_run": false
  }
 ]
