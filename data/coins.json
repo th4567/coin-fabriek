@@ -433,5 +433,20 @@
   "mint": "GALLQiPqNUVVc7CbpuhAc3eCU16aeMESBNEXEyWW4LJS",
   "signature": "4JoLABQLvpaSfh3CpF1B5Loc6a2QKGUNTcmM9D2BK2VrhTHYBsGfueQmMJfJZFnQN7G2gXDMUTMcEVoRv1ADarva",
   "dry_run": false
+ },
+ {
+  "id": "2612131202689",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "limitlesslarp",
+  "ticker": "LMTLSSLRP",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612131202689.jpg",
+  "photo_source": "voorbeeld:img_3559.jpg",
+  "created": "2026-12-13 12:02:48",
+  "mint": "EHLZ1axQk2r2KADsxYTZXWrH3gPDXvBrUAUPvongdBeC",
+  "signature": "5uQAurPCEQbng82QS3YxvFpQUjfMRnFqnrc9hn52WAaM26336LrCn2e39HRjamWahh7JQW9oTCDCyqNxt9W5nY4R",
+  "dry_run": false
  }
 ]
