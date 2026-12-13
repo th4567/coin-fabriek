@@ -538,5 +538,20 @@
   "mint": "3aubXqL8hZrEaXXcjsLPgkH6vKSsWokduxNivjLbYATQ",
   "signature": "aAnMrLFGJoLdjWDxrajva6mytKw1MyPFE9pyBq5CLzWRxvxPGjPQ8FxCKxoxy8QjEpcigsdvA1E1EdJ9HMtz4cQ",
   "dry_run": false
+ },
+ {
+  "id": "26121320522e8",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Larp",
+  "ticker": "LARP",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121320522e8.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Interior_of_Embraer_Lineage_1000_Aft_Cabin.JPG/1920px-Interior_of_Embraer_Lineage_1000_Aft_Cabin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-13 20:52:11",
+  "mint": "CBT2oBN8eF6PEGK2jHiV1c7BRCJdnBkXdfR8aTAmzrjz",
+  "signature": "4NZycVznFSC2WGcaY8LC2EAMfECgAbj4aK3GLeqEoVMNB36e8ReWzukTaExwKv6z6y8gJyQc9zv347JMPHZPtLm8",
+  "dry_run": false
  }
 ]
