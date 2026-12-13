@@ -463,5 +463,20 @@
   "mint": "HAWPsnGeYUexSTLpFpPqdtqpWFWyFsH4aHX7WyY1TLrN",
   "signature": "HVhVBmm3EogcCmRWyPhyBUXqGbyGG2R1b64sXcFnSx7w8Zwy26N6tJY1voxHmUoMR2kUPVxZnH5oRsReVfNDBAn",
   "dry_run": false
+ },
+ {
+  "id": "2612131454519",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Larp for the gram",
+  "ticker": "LFTG",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612131454519.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Lamborghini_Countach_25th_Anniversary_at_night_front.JPG/1920px-Lamborghini_Countach_25th_Anniversary_at_night_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-13 14:54:23",
+  "mint": "4391sT1MgYDttJkTNCbPx24sLVmr36vizS1ZENi4r6Dy",
+  "signature": "66HzLqoXLt932j2VEAvhy2crLB6YUmNaA9TSb7HuT61jkcPg7gQHPXL9Pdp2rmAGM5rBZA5JRpPDKHv1iQunHtSW",
+  "dry_run": false
  }
 ]
