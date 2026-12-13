@@ -523,5 +523,20 @@
   "mint": "6JYSZGRRqdPtQCug2D7yotaenZQxkeArAYUnRhrkLQ8j",
   "signature": "5aLmJVSFCpuVW3uryQNjY2cuHo7nTq7mfWDM2EMsdbMYHfemNQbg3mYNNAsUjMto1MPSGtcnKofhM4YxVB7wUc6T",
   "dry_run": false
+ },
+ {
+  "id": "26121319477e0",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "full time larper",
+  "ticker": "FUTILA",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121319477e0.jpg",
+  "photo_source": "voorbeeld:img_3564.jpg",
+  "created": "2026-12-13 19:47:10",
+  "mint": "3aubXqL8hZrEaXXcjsLPgkH6vKSsWokduxNivjLbYATQ",
+  "signature": "aAnMrLFGJoLdjWDxrajva6mytKw1MyPFE9pyBq5CLzWRxvxPGjPQ8FxCKxoxy8QjEpcigsdvA1E1EdJ9HMtz4cQ",
+  "dry_run": false
  }
 ]
