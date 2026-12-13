@@ -478,5 +478,20 @@
   "mint": "4391sT1MgYDttJkTNCbPx24sLVmr36vizS1ZENi4r6Dy",
   "signature": "66HzLqoXLt932j2VEAvhy2crLB6YUmNaA9TSb7HuT61jkcPg7gQHPXL9Pdp2rmAGM5rBZA5JRpPDKHv1iQunHtSW",
   "dry_run": false
+ },
+ {
+  "id": "26121316003cb",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Larp now pay later",
+  "ticker": "LNPL",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "26121316003cb.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Helicopter_flying_overhead.jpg/1920px-Helicopter_flying_overhead.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-13 16:00:46",
+  "mint": "H1ntMbvNogNeViXmG5uLPRBoksu6HQt83HzXyeE1h47R",
+  "signature": "4wDTbEE85BNk1P8omdknvmJHHCT2xQDteFBBM2V6i5A6VD9wtLNi9smgf1BMYw655Az4DnWmZWX7VDEqtm6APMoe",
+  "dry_run": false
  }
 ]
