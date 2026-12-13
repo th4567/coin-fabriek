@@ -388,5 +388,20 @@
   "mint": "3y7RoPz5j9oLM6pbwhB6MmbMo7s8xjCh76NXuJpyeHTc",
   "signature": "3teNKwtz4iwam3EWyNmTVWfdpS5jamYZEUZDxb7aQTrGUC25nC5XZiZD9xwWp1Wox2xhBhMa4qLhyqMWJSNCTwbQ",
   "dry_run": false
+ },
+ {
+  "id": "2612130718bd0",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larp academy",
+  "ticker": "LAAC",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612130718bd0.jpg",
+  "photo_source": "wikimedia:https://upload.wikimedia.org/wikipedia/commons/d/d4/148-rolex-airking-precision-14000-circa-1994-mostra-store-aix-watch-montre-rolex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "created": "2026-12-13 07:18:56",
+  "mint": "538pRJouC6UFqUCPCiyf67tW6tkcQgM2iKMtCUJXFXB8",
+  "signature": "4spGiPhyq16LJWn9PTYneDJkAHfsLwsEp7U71KNvc7jyQYr9A6rCcFGSDjZt9zoFrhzFneiZ5ZP5EG6RxdZfDEsZ",
+  "dry_run": false
  }
 ]
