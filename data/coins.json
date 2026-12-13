@@ -508,5 +508,20 @@
   "mint": "DNy36ax97mYBryL4XW8eFB1MkqTCHjVMWCkiLQgWpa5Q",
   "signature": "W6HYsymc717g7MHYoCz7Fg3Mxo3Ao9G3mD9T478sw43FjyVEFNm2dYk5QduLyCXSP5TAf2bPXpD1zxQ7WC3dt5K",
   "dry_run": false
+ },
+ {
+  "id": "2612131823645",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "lets l4rp",
+  "ticker": "LETSLARP",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612131823645.jpg",
+  "photo_source": "voorbeeld:img_3602.jpg",
+  "created": "2026-12-13 18:23:45",
+  "mint": "6JYSZGRRqdPtQCug2D7yotaenZQxkeArAYUnRhrkLQ8j",
+  "signature": "5aLmJVSFCpuVW3uryQNjY2cuHo7nTq7mfWDM2EMsdbMYHfemNQbg3mYNNAsUjMto1MPSGtcnKofhM4YxVB7wUc6T",
+  "dry_run": false
  }
 ]
