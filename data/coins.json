@@ -448,5 +448,20 @@
   "mint": "EHLZ1axQk2r2KADsxYTZXWrH3gPDXvBrUAUPvongdBeC",
   "signature": "5uQAurPCEQbng82QS3YxvFpQUjfMRnFqnrc9hn52WAaM26336LrCn2e39HRjamWahh7JQW9oTCDCyqNxt9W5nY4R",
   "dry_run": false
+ },
+ {
+  "id": "2612131343049",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "certified larper",
+  "ticker": "CELA",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612131343049.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Samsara_Yacht.jpg/1920px-Samsara_Yacht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-13 13:43:10",
+  "mint": "HAWPsnGeYUexSTLpFpPqdtqpWFWyFsH4aHX7WyY1TLrN",
+  "signature": "HVhVBmm3EogcCmRWyPhyBUXqGbyGG2R1b64sXcFnSx7w8Zwy26N6tJY1voxHmUoMR2kUPVxZnH5oRsReVfNDBAn",
+  "dry_run": false
  }
 ]
