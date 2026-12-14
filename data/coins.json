@@ -688,5 +688,20 @@
   "mint": "673XzcajRDCDyUTqLRPMgEmtKoJ4oW5dfoUWYr7xwvPJ",
   "signature": "UdXjZWLVo7wunHDEpwAUkXa3WQzKoJuZmNHo2khRFcBdawCtqvKT5Axue5mdJ8MQrUjZKQAFaqdQ5hfWQTb6Rho",
   "dry_run": false
+ },
+ {
+  "id": "2612141817fb3",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larp god",
+  "ticker": "LARPGOD",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612141817fb3.jpg",
+  "photo_source": "voorbeeld:img_3553.jpg",
+  "created": "2026-12-14 18:17:52",
+  "mint": "BG4JrVcdk3WNt62fsHArzyGdxGjYEzbAwdxQCePHTwxT",
+  "signature": "5qgsaJ5oiY5KZuM1KoetA6WcqsYUHXJrGi2vQoD1pT9sBtU9KjovG6P1FAaNKJ3cybUu5h7JArpRa1iru8r6rpET",
+  "dry_run": false
  }
 ]
