@@ -658,5 +658,20 @@
   "mint": "szKveUmNH5Uf9besCufGEcPzZsbZNs4oc9ybPZtfwLe",
   "signature": "2kW1nEvzYMZ7C2RinVAPUNp4C9R5ezE3trFXfVvYPWzgFe5GVXnFKVeNCw1LBio9stnNecz3wMkS2bPJtu1wid8V",
   "dry_run": false
+ },
+ {
+  "id": "2612141511fd0",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "limitlesl4rp",
+  "ticker": "LMTLSLRP",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612141511fd0.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mclaren_P1%2C_Basel_13.jpg/1920px-Mclaren_P1%2C_Basel_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-14 15:11:25",
+  "mint": "95LtZ8rjwqSZY95LK1dMXjT6G5nV77k5DEZaVUuJ6qhM",
+  "signature": "3fyr3wLo2NZ4L2ZnVGvUAfAKB7exVp57ZGdusFj8QFTpW7NBo4LufYERHREiotFpNngPA7WxzZmaWEtaVccRVjRv",
+  "dry_run": false
  }
 ]
