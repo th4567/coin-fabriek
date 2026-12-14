@@ -170,9 +170,9 @@
  "3rGo2qXV8zi89bFQ8NJ6P1bGK7eR4extS9YjHNwfMLM4": {
   "series": [],
   "mcap": 1599.53,
-  "h24": -0.7,
-  "change": -0.7,
-  "ts": 1797239227.5453696
+  "h24": 0.0,
+  "change": 0.0,
+  "ts": 1797246690.1137888
  },
  "3y7RoPz5j9oLM6pbwhB6MmbMo7s8xjCh76NXuJpyeHTc": {
   "series": [],
@@ -191,96 +191,93 @@
  "GR6oUTWhPxUCc819gHrqdFUvjhNFZPv2GyJ5PRo5jPy7": {
   "series": [],
   "mcap": 1728.73,
-  "h24": 6.83,
-  "change": 6.83,
-  "ts": 1797239227.5453696
+  "h24": -19.06,
+  "change": -19.06,
+  "ts": 1797246690.1137888
  },
  "GALLQiPqNUVVc7CbpuhAc3eCU16aeMESBNEXEyWW4LJS": {
   "series": [],
   "mcap": 1616.59,
-  "h24": 0.45,
-  "change": 0.45,
-  "ts": 1797239227.5453696
+  "h24": 0.0,
+  "change": 0.0,
+  "ts": 1797246690.1137888
  },
  "EHLZ1axQk2r2KADsxYTZXWrH3gPDXvBrUAUPvongdBeC": {
   "series": [],
   "mcap": 1616.59,
   "h24": 0.61,
   "change": 0.61,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "HAWPsnGeYUexSTLpFpPqdtqpWFWyFsH4aHX7WyY1TLrN": {
   "series": [],
   "mcap": 1616.59,
   "h24": 0.47,
   "change": 0.47,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "4391sT1MgYDttJkTNCbPx24sLVmr36vizS1ZENi4r6Dy": {
   "series": [],
   "mcap": 1616.6,
   "h24": 0.44,
   "change": 0.44,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "H1ntMbvNogNeViXmG5uLPRBoksu6HQt83HzXyeE1h47R": {
   "series": [],
   "mcap": 1616.59,
   "h24": 0.21,
   "change": 0.21,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "DNy36ax97mYBryL4XW8eFB1MkqTCHjVMWCkiLQgWpa5Q": {
   "series": [],
   "mcap": 1616.59,
   "h24": 0.25,
   "change": 0.25,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "6JYSZGRRqdPtQCug2D7yotaenZQxkeArAYUnRhrkLQ8j": {
   "series": [],
   "mcap": 1616.59,
   "h24": 0.04,
   "change": 0.04,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "3aubXqL8hZrEaXXcjsLPgkH6vKSsWokduxNivjLbYATQ": {
   "series": [],
   "mcap": 1616.59,
   "h24": 0.0,
   "change": 0.0,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "CBT2oBN8eF6PEGK2jHiV1c7BRCJdnBkXdfR8aTAmzrjz": {
   "series": [],
   "mcap": 1608.2,
   "h24": -1.02,
   "change": -1.02,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "FYHCmDXGTbvJVyBXrur3kL5Zykg7BkYsJvN3spwroMXr": {
   "series": [],
   "mcap": 1613.51,
   "h24": -0.25,
   "change": -0.25,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "5RiiWAjn6zhtHxxnyweNQ19Z6SFd3iwPj9NbUcHkJY9g": {
   "series": [],
   "mcap": 1613.51,
   "h24": -0.35,
   "change": -0.35,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
  },
  "8mfaPagFhbvXeNxWYP88uufxGteW2ATeDTVX4roRhQmP": {
-  "series": [
-   1.6151886978876052e-06,
-   1.619510567169834e-06
-  ],
-  "mcap": 1619.510567,
-  "h24": 0.27,
-  "change": 0.26757674121178354,
-  "ts": 1797239227.5453696
+  "series": [],
+  "mcap": 1613.51,
+  "h24": 0.01,
+  "change": 0.01,
+  "ts": 1797246690.1137888
  },
  "7tNUZHfBeqwPZgS9Cq2G72Tpg2nGjJQ2QSjHQcgyrRXK": {
   "series": [
@@ -291,6 +288,16 @@
   "mcap": 1611.683708,
   "h24": -0.55,
   "change": -0.5478903881871444,
-  "ts": 1797239227.5453696
+  "ts": 1797246690.1137888
+ },
+ "FTqJnaLLzxahEsqCuq2fMLCUSDrhwYUtFp1qfJFf2x8M": {
+  "series": [
+   1.6119947016289865e-06,
+   1.6135700095509442e-06
+  ],
+  "mcap": 1613.57001,
+  "h24": 0.46,
+  "change": 0.09772413770130495,
+  "ts": 1797246690.1137888
  }
 }

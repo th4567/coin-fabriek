@@ -628,5 +628,20 @@
   "mint": "FTqJnaLLzxahEsqCuq2fMLCUSDrhwYUtFp1qfJFf2x8M",
   "signature": "3j1iC23n5Qy13EYTLA3QBiunuf2FYFjw6KXa2sUnubQd5Uh43s4b4uVHNbMhF7CnkdUsAh52cqtHvQCJB3cyjam3",
   "dry_run": false
+ },
+ {
+  "id": "2612141111620",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "larp the lifestyle",
+  "ticker": "LATHLI",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612141111620.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/386th_AEW_Financial_Management_flight_makes_money_moves_%288925644%29.jpg/1920px-386th_AEW_Financial_Management_flight_makes_money_moves_%288925644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-14 11:11:27",
+  "mint": "J6EVMCVBJCeGETxw9eBSvLuQpsJb3AvTBtibCnWWFH8Q",
+  "signature": "4WELxos36Tymr5Hz4L2Y5UVqM7yLdgn9PqcCyRbLeg3yt58NghXURYt52SLykrcCDPMyh8dHHD47PfoADJ5mfjfS",
+  "dry_run": false
  }
 ]
