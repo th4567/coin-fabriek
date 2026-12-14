@@ -643,5 +643,20 @@
   "mint": "J6EVMCVBJCeGETxw9eBSvLuQpsJb3AvTBtibCnWWFH8Q",
   "signature": "4WELxos36Tymr5Hz4L2Y5UVqM7yLdgn9PqcCyRbLeg3yt58NghXURYt52SLykrcCDPMyh8dHHD47PfoADJ5mfjfS",
   "dry_run": false
+ },
+ {
+  "id": "2612141300d88",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "keep l4rping",
+  "ticker": "KELA",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612141300d88.jpg",
+  "photo_source": "voorbeeld:img_3603.jpg",
+  "created": "2026-12-14 13:00:50",
+  "mint": "szKveUmNH5Uf9besCufGEcPzZsbZNs4oc9ybPZtfwLe",
+  "signature": "2kW1nEvzYMZ7C2RinVAPUNp4C9R5ezE3trFXfVvYPWzgFe5GVXnFKVeNCw1LBio9stnNecz3wMkS2bPJtu1wid8V",
+  "dry_run": false
  }
 ]
