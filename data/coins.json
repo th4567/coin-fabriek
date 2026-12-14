@@ -583,5 +583,20 @@
   "mint": "5RiiWAjn6zhtHxxnyweNQ19Z6SFd3iwPj9NbUcHkJY9g",
   "signature": "FAMpBAEVJoSUeyiSQ6PdZySJsV2foCPCyErJ9nHbGojtXDCSnjDRE46KkGFEqsP6Q34XcXcxJD2wHAKaMt1v7Gf",
   "dry_run": false
+ },
+ {
+  "id": "2612140016823",
+  "kind": "coin",
+  "topic": "larp",
+  "name": "Never stop iarping",
+  "ticker": "NESTIA",
+  "caption": "limitlesslarp",
+  "description": "limitlesslarp",
+  "image": "2612140016823.jpg",
+  "photo_source": "wikimedia:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Mclaren_P1%2C_Basel_11.jpg/1920px-Mclaren_P1%2C_Basel_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "created": "2026-12-14 00:16:04",
+  "mint": "8mfaPagFhbvXeNxWYP88uufxGteW2ATeDTVX4roRhQmP",
+  "signature": "4M241CzhbfiFTYjYYJDfeQzR6nJrzLrCV73UDwM7XxsgyMrjPVgGKjekGEnrypY8qHXAMCnRMWGKhyd8qyVH5i69",
+  "dry_run": false
  }
 ]
